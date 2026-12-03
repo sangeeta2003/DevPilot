@@ -53,5 +53,9 @@ Thumbs.db
 *.tmp
 *.swp
 *.bak
+<<<<<<< HEAD
 # Spring Boot secrets
 application.properties
+=======
+application-local.properties
+>>>>>>> 6bcf5c4 (done)
