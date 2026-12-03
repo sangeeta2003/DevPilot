@@ -53,3 +53,5 @@ Thumbs.db
 *.tmp
 *.swp
 *.bak
+# Spring Boot secrets
+application.properties
